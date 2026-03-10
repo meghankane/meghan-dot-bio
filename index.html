@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meghan Kane</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Source+Sans+3:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f5f0e8;
+            --text: #2d2d2d;
+            --heading: #4a2d6b;
+            --accent: #2a8a8a;
+            --accent-hover: #1d6b6b;
+            --muted: #6b6b6b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans 3', 'Georgia', serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 17px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 60px 32px 80px;
+        }
+
+        h1 {
+            font-family: 'Fraunces', serif;
+            font-weight: 400;
+            font-size: 2.6rem;
+            color: var(--heading);
+            margin-bottom: 12px;
+            letter-spacing: -0.01em;
+        }
+
+        h2 {
+            font-family: 'Fraunces', serif;
+            font-weight: 400;
+            font-size: 1.65rem;
+            color: var(--heading);
+            margin-top: 8px;
+            margin-bottom: 20px;
+            letter-spacing: -0.01em;
+        }
+
+        .tagline {
+            font-style: italic;
+            color: var(--muted);
+            margin-bottom: 28px;
+            font-size: 1rem;
+        }
+
+        .tagline a {
+            color: var(--accent);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .tagline a:hover {
+            color: var(--accent-hover);
+        }
+
+        section {
+            margin-bottom: 28px;
+        }
+
+        .section-label {
+            font-weight: 600;
+            color: var(--heading);
+        }
+
+        .section-label::before {
+            content: "✳ ";
+            font-size: 0.85em;
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+            transition: color 0.15s ease;
+        }
+
+        a:hover {
+            color: var(--accent-hover);
+        }
+
+        .education {
+            margin-bottom: 16px;
+        }
+
+        .education strong, .education b {
+            font-weight: 600;
+        }
+
+        ul {
+            margin-left: 24px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 4px;
+        }
+
+        .interests {
+            margin-top: 40px;
+            padding-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 40px 20px 60px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+            }
+
+            body {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Meghan Kane</h1>
+
+        <h2>Computational biology research</h2>
+
+        <p class="tagline">Berlin based, portion of year back home (NYC area). For collaborations, reach out on <a href="https://x.com/meghafon" target="_blank" rel="noopener">Twitter</a> or <a href="https://www.linkedin.com/in/meghanmkane/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+
+        <section>
+            <p><span class="section-label">Current work</span>: Doctoral research at <strong>Max Delbrück Center for Molecular Medicine (Helmholtz)</strong>. Joint project focused on gene regulation, epigenetics in <a href="https://www.mdc-berlin.de/mittnenzweig#t-team" target="_blank" rel="noopener">Mittnenzweig</a> and <a href="https://www.mdc-berlin.de/robson" target="_blank" rel="noopener">Robson</a> labs. Based in the Biomedical Sciences PhD program at <a href="https://www.charite.de" target="_blank" rel="noopener">Charité – Universitätsmedizin Berlin</a>.</p>
+        </section>
+
+        <section class="education">
+            <p><strong>Education:</strong> BSc, <strong>MIT</strong>: Mathematics, CS; MSc, <strong>Freie Universität Berlin</strong>: Mathematics</p>
+            <ul>
+                <li>Global <strong>Teaching Assistant</strong> for <strong>MIT Media Lab's Synthetic Biology</strong> course <a href="https://htgaa.org/" target="_blank" rel="noopener">"How To Grow Almost Anything"</a>, 2023-2025</li>
+            </ul>
+        </section>
+
+        <section>
+            <p><span class="section-label">Previous work</span> includes: Master's thesis research at <strong>Max Planck Institute for Molecular Genetics</strong> in <a href="https://www.molgen.mpg.de/vingron-lab" target="_blank" rel="noopener">Vingron lab</a> focused on <em>in silico</em> simulation of deep mutational scanning to predict mutation effects on viral proteins, software development at <strong>SoundCloud</strong>, research at <strong>MIT Media Lab</strong> (<a href="https://www.media.mit.edu/projects/moca/people/" target="_blank" rel="noopener">Moca</a>/<a href="https://sana.mit.edu/about" target="_blank" rel="noopener">SanaMobile</a>: telemedicine system deployed in developing countries), <strong>Hochschule Darmstadt</strong> part-time university lecturer for a machine learning elective, <strong>Udacity</strong> educator/course developer (<a href="https://www.udacity.com/course/core-ml--ud1038" target="_blank" rel="noopener">CoreML course</a>), and other collaborations with academia <a href="https://scholar.google.com/citations?user=f34A5pYAAAAJ&hl=en" target="_blank" rel="noopener">(e.g. high energy physics - CERN)</a>. Recent freelance projects span <a href="https://livekindred.com/" target="_blank" rel="noopener">Kindred</a> a thoughtful network for home sharing based on reciprocity &amp; trust, computer vision/ML-driven app custom eyewear app <a href="https://www.topologyeyewear.com/" target="_blank" rel="noopener">Topology eyewear</a>, &amp; on-device audio processing/transcription for <a href="https://www.cleferpiano.app/" target="_blank" rel="noopener">Clefer</a>.</p>
+        </section>
+
+        <section class="interests">
+            <p><span class="section-label">Other interests</span> include various sports (hiking, running, skateboarding, cycling), house/techno/jazz/funk music (<a href="https://soundcloud.com/meghaphone" target="_blank" rel="noopener">Soundcloud</a>), piano, discussing ideas in salons (e.g. <a href="https://interintellect.com/" target="_blank" rel="noopener">InterIntellect</a>), cooking vegetarian food, &amp; more.</p>
+        </section>
+    </main>
+</body>
+</html>
